@@ -33,7 +33,7 @@ const MODEL_CONFIG = {
   glmflash:     ["z-ai/glm-5.3-flash",          "glm"],
   deepseek:     ["deepseek-ai/deepseek-v4-pro", "deepseek"],
   minimax:      ["minimaxai/minimax-m3",        "none"],
-  kimi:         ["moonshotai/kimi-k3",          "kimi"],
+  kimi:         ["moonshotai/kimi-k3.1-pro",          "kimi"],
 };
 // ============================================================
 
